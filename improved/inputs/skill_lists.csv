@@ -1,0 +1,198 @@
+type,cluster,skill,count,included
+complementary,Analytical Thinking,Problem Solving,1108795,True
+complementary,Analytical Thinking,Critical Thinking,273688,True
+complementary,Analytical Thinking,Systems Thinking,6764,True
+complementary,Analytical Thinking,Creative Thinking,29065,True
+complementary,Analytical Thinking,Strategic Thinking,56005,True
+complementary,Analytical Thinking,Analytical Skills,266223,True
+complementary,Analytical Thinking,Independent Thinking,12969,True
+complementary,Analytical Thinking,Intelligence Analysis,4706,True
+complementary,Analytical Thinking,Creative Problem Solving,37994,True
+complementary,Analytical Thinking,Analytical Thinking,32338,True
+complementary,Digital Literacy,Digital Content,8124,True
+complementary,Digital Literacy,Digital Arts,1201,False
+complementary,Digital Literacy,Digital Capabilities,2398,True
+complementary,Digital Literacy,Information Literacy,1221,True
+complementary,Digital Literacy,Educational Technologies,9478,False
+complementary,Digital Literacy,Literacy,14192,False
+complementary,Digital Literacy,Digital Literacy,4206,True
+complementary,Digital Literacy,Computer Literacy,664990,True
+complementary,Digital Literacy,Health Literacy,1321,False
+complementary,Digital Literacy,Digital Acumen,1166,True
+complementary,Resilience,Tactfulness,128776,True
+complementary,Resilience,Courage,16828,True
+complementary,Resilience,Preparedness,4426,True
+complementary,Resilience,Disaster Preparedness,2564,False
+complementary,Resilience,Ingenuity,9511,True
+complementary,Resilience,Tenacity,15986,True
+complementary,Resilience,Healing,1892,False
+complementary,Resilience,Resilience,62862,True
+complementary,Resilience,Resourcefulness,79478,False
+complementary,Resilience,Survivability,1572,True
+complementary,Technical Proficiency,Study Skills,2106,False
+complementary,Technical Proficiency,Technical Training,42819,True
+complementary,Technical Proficiency,Analytical Skills,266223,False
+complementary,Technical Proficiency,Mechanical Aptitude,57640,True
+complementary,Technical Proficiency,Technical Subject Matter,5436,True
+complementary,Technical Proficiency,Diagnostic Skills,4111,True
+complementary,Technical Proficiency,Digital Acumen,1166,True
+complementary,Technical Proficiency,Fine Motor Skills,111080,False
+complementary,Technical Proficiency,Technical Acumen,55124,True
+complementary,Technical Proficiency,Competency Assessment,5333,True
+complementary,Ethics,Honesty,120982,True
+complementary,Ethics,Confidentiality,372250,False
+complementary,Ethics,Professional Responsibility,3203,True
+complementary,Ethics,Business Ethics,14730,True
+complementary,Ethics,Medical Ethics,8246,False
+complementary,Ethics,Personal Integrity,24973,True
+complementary,Ethics,Nursing Ethics,1243,False
+complementary,Ethics,Ethical Standards And Conduct,303842,True
+complementary,Ethics,Accountability,330622,True
+complementary,Ethics,Compassion,123864,False
+complementary,Working with Others,Interdisciplinary Collaboration,2700,True
+complementary,Working with Others,Teamwork,474835,True
+complementary,Working with Others,Delegation Skills,13083,True
+complementary,Working with Others,Collaborative Communications,1609,True
+complementary,Working with Others,Collaboration,133059,True
+complementary,Working with Others,Team Building,87719,True
+complementary,Working with Others,Cross-Functional Collaboration,10986,True
+complementary,Working with Others,Team Processes,4299,True
+complementary,Working with Others,Partner Development,2623,True
+complementary,Working with Others,Support Colleagues,1052,True
+complementary,Self-Efficiency,Self-Awareness,14216,True
+complementary,Self-Efficiency,Self-Motivation,413397,True
+complementary,Self-Efficiency,Self-Control,6464,True
+complementary,Self-Efficiency,Self-Sufficiency,4780,True
+complementary,Self-Efficiency,Self-Discipline,81260,True
+complementary,Self-Efficiency,Business Efficiency,1162,True
+complementary,Self-Efficiency,Conscientiousness,17643,True
+complementary,Self-Efficiency,Resourcefulness,79478,True
+complementary,Self-Efficiency,Operational Efficiency,27450,False
+complementary,Self-Efficiency,Self-Regulation,1157,False
+substitutable,Summary and Reporting,Management Reporting,32834,True
+substitutable,Summary and Reporting,Report Creation,2247,True
+substitutable,Summary and Reporting,Report Development,5148,True
+substitutable,Summary and Reporting,Report Analysis,1609,True
+substitutable,Summary and Reporting,Statistical Reporting,14162,False
+substitutable,Summary and Reporting,Operational Reporting,4375,True
+substitutable,Summary and Reporting,Business Reporting,6120,True
+substitutable,Summary and Reporting,Report Building,1312,True
+substitutable,Summary and Reporting,Reporting and Analysis,10849,True
+substitutable,Summary and Reporting,Reports Analysis,1345,True
+substitutable,Language and Text Review,Language Arts,5201,True
+substitutable,Language and Text Review,Writing Systems,27337,True
+substitutable,Language and Text Review,Reviewing Applications,2408,True
+substitutable,Language and Text Review,Code Review,40232,False
+substitutable,Language and Text Review,Document Review,8125,True
+substitutable,Language and Text Review,English Language,635617,True
+substitutable,Language and Text Review,Foreign Language,9874,True
+substitutable,Language and Text Review,Language Development,2150,True
+substitutable,Language and Text Review,Multilingualism,197313,True
+substitutable,Language and Text Review,Written English,22707,True
+substitutable,Customer Service,Customer Service,2622996,True
+substitutable,Customer Service,Customer Service Desk,3276,True
+substitutable,Customer Service,Healthcare Customer Service,1342,True
+substitutable,Customer Service,Sales Support,46062,True
+substitutable,Customer Service,Client Services,34742,True
+substitutable,Customer Service,Support Services,65689,True
+substitutable,Customer Service,Technical Support,96506,True
+substitutable,Customer Service,Customer Support,77539,True
+substitutable,Customer Service,Customer Service Training,3611,True
+substitutable,Customer Service,Customer Service Management,4955,True
+substitutable,Office and Financial Administration,Financial Services,125245,False
+substitutable,Office and Financial Administration,Office Management,63841,True
+substitutable,Office and Financial Administration,Certified Management Accountant,1103,False
+substitutable,Office and Financial Administration,Bookkeeping,71591,True
+substitutable,Office and Financial Administration,Sales Administration,3291,True
+substitutable,Office and Financial Administration,Accounting Management,3851,True
+substitutable,Office and Financial Administration,Business Administration,133334,True
+substitutable,Office and Financial Administration,Office Administration,17956,True
+substitutable,Office and Financial Administration,Accounting,472847,False
+substitutable,Office and Financial Administration,Financial Management,60884,False
+ai,AI/ML,Machine Learning,57774,False
+ai,AI/ML,Artificial Intelligence,46187,False
+ai,AI/ML,Deep Learning,8807,True
+ai,AI/ML,TensorFlow,6784,True
+ai,AI/ML,Automation Systems,6217,True
+ai,AI/ML,Text Retrieval Systems,5800,True
+ai,AI/ML,Data Version Control (DVC),4705,True
+ai,AI/ML,Machine Learning Algorithms,4448,True
+ai,AI/ML,PyTorch (Machine Learning Library),4350,True
+ai,AI/ML,Artificial Neural Networks,3382,True
+ai,AI/ML,Scikit-Learn (Python Package),3249,True
+ai,AI/ML,Generative Artificial Intelligence,3015,True
+ai,AI/ML,Chatbot,2478,True
+ai,AI/ML,Keras (Neural Network Library),2045,True
+ai,AI/ML,MLOps (Machine Learning Operations),1571,True
+ai,AI/ML,AWS SageMaker,1505,True
+ai,AI/ML,Random Forest Algorithm,1273,True
+ai,AI/ML,Intelligent Automation,1192,True
+ai,AI/ML,Reinforcement Learning,1167,True
+ai,AI/ML,Feature Engineering,1088,True
+ai,AI/ML,Machine Learning Methods,1062,True
+ai,AI/ML,Systems Automation,1056,True
+ai,AI/ML,Support Vector Machine,1028,True
+ai,AI/ML,Automated Data Cleaning,959,True
+ai,AI/ML,Knowledge-Based Systems,923,True
+ai,AI/ML,Large Language Modeling,918,True
+ai,AI/ML,OpenCV,796,True
+ai,AI/ML,Natural Language Understanding (NLU),768,True
+ai,AI/ML,Azure Machine Learning,767,True
+ai,AI/ML,Boosting,710,True
+ai,AI/ML,Unsupervised Learning,649,True
+ai,AI/ML,AIOps (Artificial Intelligence For IT Operations),648,True
+ai,AI/ML,Recommender Systems,646,True
+ai,AI/ML,Cognitive Computing,616,True
+ai,AI/ML,Torch (Machine Learning),610,True
+ai,AI/ML,H2O.ai,596,True
+ai,AI/ML,Transformer (Machine Learning Model),550,True
+ai,AI/ML,Object Tracking,549,True
+ai,AI/ML,Apache MXNet,540,True
+ai,AI/ML,Dynamic Routing,533,True
+ai,AI/ML,Applications Of Artificial Intelligence,504,True
+ai,AI/ML,Knowledge Engineering,502,True
+ai,AI/ML,AI Research,501,True
+ai,AI/ML,Recurrent Neural Network (RNN),488,True
+ai,AI/ML,OpenAI Gym Environments,476,True
+ai,AI/ML,Kubeflow,462,True
+ai,AI/ML,Association Rule Learning,455,True
+ai,AI/ML,Federated Learning,444,True
+ai,AI/ML,Feature Extraction,438,True
+ai,AI/ML,Data Sovereignty,426,True
+ai,AI/ML,Edge Intelligence,426,True
+ai,AI/ML,Language Models,425,True
+ai,AI/ML,Xgboost,421,True
+ai,AI/ML,MLflow,418,True
+ai,AI/ML,Theano (Software),403,True
+ai,AI/ML,Feature Selection,395,True
+ai,AI/ML,Intelligent Systems,390,True
+ai,AI/ML,General-Purpose Computing On Graphics Processing Units,363,True
+ai,AI/ML,Knowledge-Based Configuration,349,True
+ai,AI/ML,Machine Learning Model Training,345,True
+ai,AI/ML,Expert Systems,343,True
+ai,AI/ML,Generative Adversarial Networks,325,True
+ai,AI/ML,Text to Speech (TTS),324,True
+ai,AI/ML,Supervised Learning,322,True
+ai,AI/ML,ChatGPT,315,True
+ai,AI/ML,Gradient Boosting,308,True
+ai,AI/ML,Artificial Intelligence Development,307,True
+ai,AI/ML,Support Vector Machines (SVM),306,True
+ai,AI/ML,Automated Machine Learning,295,True
+ai,AI/ML,Convolutional Neural Networks (CNN),292,True
+ai,AI/ML,Distributed Machine Learning,288,True
+ai,AI/ML,Prompt Engineering,282,True
+ai,AI/ML,Dask (Software),277,True
+ai,AI/ML,Knowledge Representation,273,True
+ai,AI/ML,Multi-Agent Systems,272,True
+ai,AI/ML,Artificial Intelligence Markup Language (AIML),271,True
+ai,AI/ML,Apache Mahout,269,True
+ai,AI/ML,Concept Drift Detection,267,True
+ai,AI/ML,Intelligent Virtual Assistant,263,True
+ai,AI/ML,Bagging Techniques,259,True
+ai,AI/ML,Long Short-Term Memory (LSTM),252,True
+ai,AI/ML,Ensemble Methods,251,True
+ai,AI/ML,AI/ML Inference,242,True
+ai,AI/ML,Transfer Learning,238,True
+ai,AI/ML,Deep Learning Methods,237,True
+ai,AI/ML,Voice Assistant Technology,232,True
+ai,AI/ML,ModelOps,206,True

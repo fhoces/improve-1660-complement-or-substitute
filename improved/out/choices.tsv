@@ -1,0 +1,26 @@
+choice	options	chosen	why	place in the paper
+How 9,998,342 postings become N 4,520,774	leave out postings with no stated minimum experience; set them to zero (--missing-experience)	leave out	Not stated. Minimum experience enters as a number and has no "none listed" level, while education has one. The printed N is the test	Page 3; Table S8, page 25; Table S9, page 30
+Postings with no region, industry or occupation	left out	left out	Not stated. The count left out at each step is printed	Table S9, page 30
+Postings the vendor marks as unclassified (industry or occupation)	kept with their own code; left out, by leaving the code empty in the file	kept	Not stated. Table S2 says the data hold unclassified occupations. They could be part of the postings that leave	Table S2, page 16
+Years	--start-year, --end-year	2018 to 2024	The main text, Figure 1 and section S4.A say 2024. Section S1 and Table S8 say 2023. Table S13 has 353 US region-years, more than the 51 regions of Table S1 give in six years	Pages 3, 14, 25, 26 and 34
+AI skills	the vendor's AI/ML subcategory without its two generic skills; the 85 skills printed (--ai-skills)	subcategory	The text defines the set by the subcategory. Table S7 prints only the skills with 200 postings or more	Page 4; section S2.B, page 21; Table S7, page 22
+Complementary and substitutable skills	the printed lists, included skills only	printed lists	Printed in full, with the authors' decision	Tables S5 and S6, pages 19 and 20
+Matching of skill names	exact, without regard to case or outer spaces	exact	Not stated. Printed skills not found are listed	Section S2.A, page 18
+Region	state; another geography (the column given)	state	Not stated for the regression. Table S1 is by state, and the region counts of Table S13 fit states	Pages 15, 25 and 34
+Industry	NAICS 2-digit sector; another (the column given)	NAICS 2-digit	Not stated. The 138 US industry-years of Table S13 fit 20 sectors in seven years	Pages 25 and 34
+Occupation	digits of the O*NET-SOC code (--occupation-digits)	two digits	Not stated. The panels are two-digit groups and drop the occupation effects, which fits effects at two digits	Table S9, page 30
+Education	one effect per level; one ordered number (--education)	one effect per level	Table S9 ticks it as a fixed effect. Table S8 calls it an ordinal variable	Pages 25 and 30
+Experience	linear	linear	One coefficient is printed	Table S9, page 30
+Standard errors of the logits	classical; robust (--se)	classical	Not stated	Table S9, page 30
+Reference levels	2018; none listed; first in order	as listed	Only 2018 is stated. They change the intercept and nothing else	Table S8, page 25
+Levels where the outcome never varies	left out and counted	left out	Such a level has no finite estimate. Leaving it out does not change the other coefficients	None
+Deciding number and match rule	coefficient; percent change	coefficient, within 4 percent of 0.18	Figure 2 labels the coefficient a percent change; exp(0.18) - 1 is 19.7 percent	Figure 2, page 11; Table S9, page 30
+Wage sample	AI roles with a posted salary above zero, same controls	as stated	The paper prints N 9,990	Section S3.A, page 23; Table S11, page 31
+Entities in the external effects	at least one AI role in the year; more (--min-ai)	at least one	Stated for the sample. Whether it holds by year is our reading	Section S3.B, page 24
+Industry of a company	most common industry over its postings	most common	Not stated	Table S8, page 25
+Industry effects at the industry and region levels	industry level on, region level off; none at any level (--no-industry-effects)	on for companies and industries	Table S13 ticks them at every level, Table S8 names the company level only. A region has no industry of its own	Pages 25 and 34
+Total postings, a control	count; logarithm; none (--total)	count	Table S8 gives a number. Table S13 does not show the coefficient	Pages 25 and 34
+Weights in the external effects	none	none	Not stated	Section S3.B, page 24
+Standard errors in the external effects	robust; classical (--se)	robust	Not stated. Usual for a fractional logit	Section S3.B, page 24
+Marginal effects	average over the entities	average	Not stated. For the 0/1 indicator, the average change from 0 to 1	Tables S13 and S14, pages 34 and 38
+Figure 1	ratio of probabilities; ratio of odds (--form)	ratio of probabilities	The text calls it an odds ratio and describes a probability relative to another	Page 4

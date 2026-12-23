@@ -1,0 +1,29 @@
+passed	01 AI roles come from printed AI skills, and Machine Learning alone does not count
+passed	01 an excluded skill (Confidentiality) does not count, an included one does
+passed	01 the any flags are the union of the clusters
+passed	01 the vendor's subcategory adds the AI skills that Table S7 does not print
+passed	01 printed skills not found are listed
+passed	02 the sample: United States, 2018 to 2024, experience stated
+passed	02 occupation codes: two digits by default, three on request, and too short a code stops
+passed	02 logit on cells equals statsmodels on single postings (coefficients, errors, pseudo R2, N)
+passed	02 the planted effect is inside its interval
+passed	02 an occupation panel has no occupation effects and equals statsmodels
+passed	02 three-digit occupation effects equal statsmodels, and the panels keep their postings
+passed	02 robust errors equal statsmodels
+passed	02 education as one ordered number equals statsmodels
+passed	02 wage regression equals statsmodels
+passed	02 a region where the outcome never varies is left out and counted
+passed	02 the match rule takes 0.1730 and 0.1870, refuses 0.1725, 0.1880 and 0.195
+passed	03 company cells: AI share and skill share in other postings equal a second count
+passed	03 company level: fractional logit, robust errors and marginal effect equal statsmodels
+passed	03 industry cells: AI share and skill share in other postings equal a second count
+passed	03 industry level: fractional logit, robust errors and marginal effect equal statsmodels
+passed	03 region cells: AI share and skill share in other postings equal a second count
+passed	03 region level: fractional logit, robust errors and marginal effect equal statsmodels
+passed	03 a company has its most common industry, and one with no industry is left out
+passed	03 extensive margin equals statsmodels, companies with no AI role included
+passed	04 both forms of the ratio equal a second calculation
+passed	00 closest skills come in the order of their cosine
+passed	the whole chain from two pairs of files gives the same estimate
+passed	every switch runs
+passed	04 the script uses the United States only

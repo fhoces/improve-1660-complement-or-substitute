@@ -1,0 +1,4 @@
+file	address	date	sha256
+2412.19754v4.pdf	https://arxiv.org/pdf/2412.19754v4	2026-12-03	5080bec6c4aa1cf7f66f2f40051e4e84155a6cf274ef873574bf7638b5b45173
+skill_lists.csv	transcribed from the images of Tables S5, S6 and S7 (PDF pages 19, 20 and 22) of the paper above; names, counts and flags compared with a machine reading of the images	2026-12-23	438a44aa0c488afe68ed2e4792775e8cfd76100e08df78fc3f0bf9759454348b
+printed_tables.csv	transcribed from Tables S9 to S13 (PDF pages 30, 31 and 34) of the paper above	2026-12-23	8abaa526f26e97f4ccc5eb8c265025e1a0d8f717f393977d3560a6855d965740

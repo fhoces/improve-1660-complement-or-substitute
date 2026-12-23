@@ -1,0 +1,10 @@
+agrees	Figure 2 against Table S9: 39 of 39 drawn points within rounding plus one pixel
+agrees	The main number: 0.1754 drawn (one pixel is 0.0004), 0.18 printed
+agrees	First panel of Figure 2: the drawn intervals are 1.96 times the printed standard errors, within rounding (main number: 0.0109 drawn, 0.01 printed)
+agrees	Stars against coefficient and standard error: 76 of 76 possible given rounding
+agrees	Table S9: the four occupation groups add up to 1,892,831 postings, below the 4,520,774 of all occupations
+note	Table S7: the included AI skills with 200 postings or more are listed 94,147 times, so they mark at most that many AI roles
+note	N of Table S9 over the postings of the sample: 0.452. The paper does not say why the rest leave. Our default: they state no minimum experience
+agrees	Table S13: marginal effect over coefficient is the average of p(1 - p), which cannot exceed 0.25: 0.158 to 0.243 in 18 columns
+agrees	Table S13: 353 US region-years. If the regions are the 51 of Table S1, six years give at most 306 and seven at most 357, so the years are 2018 to 2024
+agrees	Table S13: 138 US industry-years. The 20 NAICS sectors give 140 in seven years
